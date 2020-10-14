@@ -1,0 +1,32 @@
+# Online áruház
+
+A repository a [BME-VIK](https://www.vik.bme.hu), [Számítógép-biztonság (VIHIMA06)](https://portal.vik.bme.hu/kepzes/targyak/VIHIMA06/) tárgy keretein belül teljesítendő házi feladat megoldásait tartalmazza. A házi feladat aktuális, 2020 őszi félévre vonatkozó részletes leírása a [tárgyhonlapon](https://www.crysys.hu/education/VIHIMA06) megtalálható.
+
+### Feladat rövid leírása
+A félév során egy open source alkalmazást kell elkészíteni csapatokban. A projekt célja a tanult módszerek alkalmazása a gyakorlatban, egy biztonságkritikus szoftver teljes tervezési, fejlesztési, és tesztelési folyamatának az elvégzése. Egy olyan online áruházat kell készíteni, amiben egyedi formátumú animált képeket lehet vásárolni. A szoftvernek a CAFF (CrySyS Animated File Format) formátumot kell támogatnia. A teljes rendszer kell, hogy tartalmazzon egy HTTP(S) protokollon elérhető távoli szolgáltatást, valamint az ahhoz tartozó webes vagy mobil klienst.
+
+A teljes leírás megtalálható a [tárgyhonlapon](https://www.crysys.hu/education/VIHIMA06).
+
+
+## Tartalom
+Az alábbi fejezet fogja össze a részfeladatok elvégzése során elkészített Wiki oldalakat. A jobb áttekinthetőség kedvéért több oldalra tagoltuk a fejezeteket. Ha egy fejezet további fejezeteket tartalmaz, akkor abban a fejezetben is megtalálható a további alfejezetekre vezető linkek. A gyorsabb kereshetőség kedvéért miden fejezet és alfejezet fel van tüntetve ebben a fejezetben is.
+
+### Tervezés
+
+* [Bevezetés]()
+* [Követelmények]()
+   * [Funkcionális követelmények]()
+   * [Biztonsági követelmények és célok]()
+* [Threat assessment]()
+   * [Assetek megállapítása]()
+   * [Támadó modell kidolgozása]()
+   * [Szükséges biztonsági funkcionalitások]()
+* [Architektúra tervek]()
+   * [A rendszer struktúrája]()
+   * [A rendszer viselkedés]()
+* [Tesztelési terv]()
+
+
+
+
+
