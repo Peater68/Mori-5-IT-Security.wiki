@@ -13,18 +13,18 @@ Az alábbi fejezet fogja össze a részfeladatok elvégzése során elkészítet
 
 ### Tervezés
 
-* [Bevezetés](https://github.com/Peater68/Mori-5-IT-Security/wiki/Bevezetés)
-* [Követelmények](https://github.com/Peater68/Mori-5-IT-Security/wiki/Követelmények)
+* [Bevezetés](https://github.com/Peater68/Mori-5-IT-Security/wiki/1.-Bevezetés)
+* [Követelmények](https://github.com/Peater68/Mori-5-IT-Security/wiki/2.-Követelmények)
    * [Funkcionális követelmények]()
    * [Biztonsági követelmények és célok]()
-* [Threat assessment](https://github.com/Peater68/Mori-5-IT-Security/wiki/Threat-assessment)
+* [Threat assessment](https://github.com/Peater68/Mori-5-IT-Security/wiki/3.-Threat-assessment)
    * [Assetek megállapítása]()
    * [Támadó modell kidolgozása]()
    * [Szükséges biztonsági funkcionalitások]()
-* [Architektúra tervek](https://github.com/Peater68/Mori-5-IT-Security/wiki/Architektúra-tervek)
+* [Architektúra tervek](https://github.com/Peater68/Mori-5-IT-Security/wiki/4.-Architektúra-tervek)
    * [A rendszer struktúrája]()
    * [A rendszer viselkedés]()
-* [Tesztelési terv](https://github.com/Peater68/Mori-5-IT-Security/wiki/Tesztelési-terv)
+* [Tesztelési terv](https://github.com/Peater68/Mori-5-IT-Security/wiki/5.-Tesztelési-terv)
 
 
 
