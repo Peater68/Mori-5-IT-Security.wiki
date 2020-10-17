@@ -15,15 +15,15 @@ Az alábbi fejezet fogja össze a részfeladatok elvégzése során elkészítet
 
 * [Bevezetés](https://github.com/Peater68/Mori-5-IT-Security/wiki/1.-Bevezetés)
 * [Követelmények](https://github.com/Peater68/Mori-5-IT-Security/wiki/2.-Követelmények)
-   * [Funkcionális követelmények]()
-   * [Biztonsági követelmények és célok]()
+   * [Funkcionális követelmények](https://github.com/Peater68/Mori-5-IT-Security/wiki/2.1-Funkcionális-követelmények)
+   * [Biztonsági követelmények és célok](https://github.com/Peater68/Mori-5-IT-Security/wiki/2.2-Biztonsági-követelmények-és-célok)
 * [Threat assessment](https://github.com/Peater68/Mori-5-IT-Security/wiki/3.-Threat-assessment)
-   * [Assetek megállapítása]()
-   * [Támadó modell kidolgozása]()
-   * [Szükséges biztonsági funkcionalitások]()
+   * [Assetek megállapítása](https://github.com/Peater68/Mori-5-IT-Security/wiki/3.1-Assetek-megállapítása)
+   * [Támadó modell kidolgozása](https://github.com/Peater68/Mori-5-IT-Security/wiki/3.2-Támadó-modell-kidolgozása)
+   * [Szükséges biztonsági funkcionalitások](https://github.com/Peater68/Mori-5-IT-Security/wiki/3.3-Szükséges-biztonsági-funkcionalitások)
 * [Architektúra tervek](https://github.com/Peater68/Mori-5-IT-Security/wiki/4.-Architektúra-tervek)
-   * [A rendszer struktúrája]()
-   * [A rendszer viselkedés]()
+   * [A rendszer struktúrája](https://github.com/Peater68/Mori-5-IT-Security/wiki/4.1-A-rendszer-struktúrája)
+   * [A rendszer viselkedés](https://github.com/Peater68/Mori-5-IT-Security/wiki/4.2-A-rendszer-viselkedés)
 * [Tesztelési terv](https://github.com/Peater68/Mori-5-IT-Security/wiki/5.-Tesztelési-terv)
 
 
