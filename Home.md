@@ -26,7 +26,9 @@ Az alábbi fejezet fogja össze a részfeladatok elvégzése során elkészítet
    * [A rendszer viselkedés](https://github.com/Peater68/Mori-5-IT-Security/wiki/4.2-A-rendszer-viselkedés)
 * [Tesztelési terv](https://github.com/Peater68/Mori-5-IT-Security/wiki/5.-Tesztelési-terv)
 
+### Dokumentáció
 
+* [Dokumentáció](https://github.com/Peater68/Mori-5-IT-Security/wiki/6.-Dokumentáció)
 
 
 
