@@ -29,6 +29,8 @@ Az alábbi fejezet fogja össze a részfeladatok elvégzése során elkészítet
 ### Dokumentáció
 
 * [Dokumentáció](https://github.com/Peater68/Mori-5-IT-Security/wiki/6.-Dokumentáció)
+   * [Szerver alkalmazás dokumentációja](https://github.com/Peater68/Mori-5-IT-Security/wiki/6.1-Szerver-alkalmazás-dokumentációja)
+   * [Kliens alkalmazás dokumentációja](https://github.com/Peater68/Mori-5-IT-Security/wiki/6.2-Kliens-alkalmazás-dokumentációja)
 
 
 
